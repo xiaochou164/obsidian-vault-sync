@@ -73,6 +73,7 @@ Vault Sync API Token 负责访问同步服务，仍然需要配置。
 | Vault Sync 连接出现 401 / 403 | 检查同步服务 API Token 的有效期、Vault 授权和读写权限 |
 | BOOTSTRAP_REQUIRES_DECISION | 本地和云端已有文件；保留原库，另建空白本地库连接 |
 | 503 / 网络不可用 | 网络恢复后使用原队列重试，保留本地暂存内容和操作 ID |
+| iOS 提示 invalid JSON | 更新到本发布仓库的最新插件文件后，重启 Obsidian；移动端已兼容 `requestUrl` 的文本 JSON 响应 |
 | 手机锁屏后同步停止 | 回到 Obsidian 前台，执行 `Sync Now` |
 
 当前自动同步主要由启动和本地文件变更触发。接收另一设备的修改时，
