@@ -76,7 +76,8 @@ Vault Sync API Token 负责访问同步服务，仍然需要配置。
 | 手机锁屏后同步停止 | 回到 Obsidian 前台，执行 `Sync Now` |
 
 当前自动同步主要由启动和本地文件变更触发。接收另一设备的修改时，
-可手动执行 `Sync Now`。
+可手动执行 `Sync Now`；在 `Open Sync Status` 面板点击 `Refresh` 也会执行一次
+同步检查并更新上传、下载和待处理队列状态。
 
 ## 文件完整性
 
