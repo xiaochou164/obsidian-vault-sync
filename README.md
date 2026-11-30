@@ -3,7 +3,7 @@
 Vault Sync 的插件安装文件发布仓库，支持通过 BRAT 在桌面和移动端安装。
 此仓库公开可读，安装插件不需要 GitHub Token。仓库同时提供 `manifest-beta.json`，兼容尚未升级到 BRAT 1.1.0 的旧版。
 
-当前版本 `1.0.4` 为预发布测试版。构建、TypeScript 检查及插件测试
+当前版本 `1.0.5` 为预发布测试版。构建、TypeScript 检查及插件测试
 已通过；iOS / iPadOS 真机验收仍待完成。本仓库仅分发插件端文件，
 同步服务需要另行配置。
 
@@ -18,10 +18,10 @@ Vault Sync 的插件安装文件发布仓库，支持通过 BRAT 在桌面和移
    xiaochou164/obsidian-vault-sync
    ```
 
-4. 选择 `1.0.4` 测试版本并添加插件。
+4. 选择 `1.0.5` 测试版本并添加插件。
 5. 在“第三方插件”中启用 `Vault Sync`。
 
-[查看 Release 安装文件](https://github.com/xiaochou164/obsidian-vault-sync/releases/tag/1.0.4)
+[查看 Release 安装文件](https://github.com/xiaochou164/obsidian-vault-sync/releases/tag/1.0.5)
 
 插件 ID 保持为 `obsidian-universal-sync`，安装目录与已有安装版一致。
 
